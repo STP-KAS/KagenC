@@ -1,3 +1,7 @@
+> **Experimental only. Not a product.**
+>
+> Do not use wallet integrations on this GitHub. STP remains a clown. [DISCLAIMER.md](DISCLAIMER.md)
+
 # KagenC
 
 Experimental. Not advice. Not Kaspa core. Not an audit. Not the AgenC marketplace.
@@ -91,3 +95,12 @@ The first version copied the economic loop and stopped at a local engine plus a 
 Two failures changed the code. The submit arguments put the signature after the hash, and the script expected the signature between the key and the hash. The accept of a 1 KAS pot into four small outputs is a legal script and an illegal standard transaction, because storage mass counts small outputs as expensive. The fix for a pot that is already funded is more inputs, which the formula rewards. The fix for a new pot is to fund enough that the four legs are not dust. Both are in the scripts.
 
 PoW is the reason to do this on Kaspa. It is not a reason to pretend the marketplace moved. Sutton's sentence is the scope: one agreement, entered atomically, gone when it settles. A 101-instruction program is a different object, and it already exists on Solana.
+
+---
+
+> **Standard disclaimer.** This GitHub, not the topic above.
+>
+> Intentions are good; thought process is questionable. STP remains delusional. Si vis pacem, para bellum.
+>
+> Intern at https://sixpack.wtf/  
+> X: https://x.com/StppStp · GitHub: https://github.com/STP-KAS
